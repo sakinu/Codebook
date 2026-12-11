@@ -1,0 +1,26 @@
+build.py
+  s_21f1ff57c5322f::t_a1e285a49a68b4 51
+codes/math/prime_numbers.tex
+  s_21f1ff57c5322f::t_56228f9ba5e9f0 34-41
+  s_21f1ff57c5322f::t_383668fa86a5bb 1-33,42-61
+codes/math/Mobius_Inversion_lemma.tex
+  s_21f1ff57c5322f::t_10039278c70914 1-55
+codes/math/Mobius_Inversion_.cpp
+  s_21f1ff57c5322f::t_376d682bcc05eb 1-15
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "73324fe705bed4f06dc25c2696e70846fd40a178",
+  "prompts": {},
+  "sessions": {
+    "s_21f1ff57c5322f": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "24b4e07d-faea-4952-87a7-2f425c95e114",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "sakinu <sakinu080712345@gmail.com>"
+    }
+  }
+}
